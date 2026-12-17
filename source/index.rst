@@ -159,6 +159,7 @@ Unsupervised
    widgets/unsupervised/savedistancematrix
    widgets/unsupervised/hierarchicalclustering
    widgets/unsupervised/kmeans
+   widgets/unsupervised/kmeansflow
    widgets/unsupervised/louvainclustering
    widgets/unsupervised/DBSCAN
    widgets/unsupervised/mds

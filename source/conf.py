@@ -48,6 +48,9 @@ myst_enable_extensions = [
 	"attrs_inline"
 ]
 
+# Generate anchors for headings, so pages can link to their own sections
+myst_heading_anchors = 2
+
 # Add any paths that contain templates here, relative to this directory.
 templates_path = ["_templates"]
 
